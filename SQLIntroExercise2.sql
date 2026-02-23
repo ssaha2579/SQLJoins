@@ -30,7 +30,7 @@ where FirstName like 'J%';
 
 -- find all Macbooks
 select * from products 
-where ProductName like  '%macbook%'; 
+where Name like '%Macbook%'; 
 
 -- find all products that are on sale
 select * from products 
